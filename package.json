@@ -1,0 +1,12 @@
+{
+  "name": "notebloom-design-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Native Figma component library generator for NoteBloom",
+  "scripts": {
+    "test": "node scripts/validate.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
