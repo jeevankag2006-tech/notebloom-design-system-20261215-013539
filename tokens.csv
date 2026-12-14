@@ -1,0 +1,44 @@
+token,value,type,group,use
+primary/50,#EEF0FF,color,Primary,"Tinted backgrounds, selected rows"
+primary/600,#4338CA,color,Primary,"Main buttons, links, active states"
+primary/700,#3730A3,color,Primary,Hover on primary
+secondary/50,#E6F5F3,color,Secondary,Tinted backgrounds
+secondary/600,#0F766E,color,Secondary,"Secondary buttons, highlights"
+secondary/700,#0B5A54,color,Secondary,Hover on secondary
+neutral/0,#FFFFFF,color,Neutral,Page and card backgrounds
+neutral/50,#F7F7F9,color,Neutral,Subtle backgrounds
+neutral/200,#DEDEE6,color,Neutral,Borders and dividers
+neutral/400,#9A9AAB,color,Neutral,Disabled text and icons
+neutral/600,#555566,color,Neutral,Secondary text
+neutral/900,#17171F,color,Neutral,Main text
+success/600,#1E7B45,color,Feedback,Success text and icons
+success/50,#E8F5EE,color,Feedback,Success message background
+warning/600,#9A5B00,color,Feedback,Warning text and icons
+warning/50,#FFF4E0,color,Feedback,Warning message background
+error/600,#C0392B,color,Feedback,"Error text, error borders"
+error/50,#FDECEA,color,Feedback,Error message background
+info/600,#1D63B8,color,Feedback,Information text and icons
+info/50,#E8F1FC,color,Feedback,Information message background
+type/display,"Inter Bold 700, 40px, line height 48px",typography,Type,
+type/heading-1,"Inter Bold 700, 32px, line height 40px",typography,Type,
+type/heading-2,"Inter Semi Bold 600, 24px, line height 32px",typography,Type,
+type/heading-3,"Inter Semi Bold 600, 20px, line height 28px",typography,Type,
+type/body-large,"Inter Regular 400, 18px, line height 28px",typography,Type,
+type/body,"Inter Regular 400, 16px, line height 24px",typography,Type,
+type/small,"Inter Regular 400, 14px, line height 20px",typography,Type,
+type/caption,"Inter Semi Bold 600, 12px, line height 16px",typography,Type,
+space/4,4px,number,Spacing,
+space/8,8px,number,Spacing,
+space/12,12px,number,Spacing,
+space/16,16px,number,Spacing,
+space/24,24px,number,Spacing,
+space/32,32px,number,Spacing,
+space/48,48px,number,Spacing,
+space/64,64px,number,Spacing,
+radius/4,4px,number,Radius,
+radius/8,8px,number,Radius,
+radius/12,12px,number,Radius,
+radius/16,16px,number,Radius,
+radius/full,9999px,number,Radius,Fully round: pills and avatars
+shadow/1,"0 2px 8px, neutral/900 at 12%",effect,Shadow,Cards and menus
+shadow/2,"0 16px 40px, neutral/900 at 20%",effect,Shadow,Modals
